@@ -26,7 +26,6 @@ export type Service = {
   key: ServiceKey;
   title: string;
   pitch: string;
-  from: number | null; // vanaf-prijs excl. btw
   unit?: string;
   includes: string[];
   examples: string[];
@@ -38,7 +37,6 @@ export const services: Service[] = [
     title: 'Websites',
     pitch:
       'Een website die draait rond wat je bezoekers moeten doen: bellen, boeken of een offerte vragen. Ontworpen en gebouwd onder één dak.',
-    from: 1950,
     includes: [
       'Webdesign op maat, geen template',
       'Snel, mobiel en vindbaar in Google',
@@ -52,14 +50,13 @@ export const services: Service[] = [
     title: 'Branding & huisstijl',
     pitch:
       'Een logo, kleuren en typografie die samen kloppen, en een merk dat doorloopt van je gevel tot je Instagram. Ook voor drukwerk, signalisatie en illustratie: los of bovenop je huisstijl.',
-    from: 1250,
     includes: [
       'Logo en beeldmerk',
       'Kleuren, typografie en merkgids',
       'Brochures, flyers en affiches',
       'Werfborden, beachflags en autobestickering',
       'Illustraties op maat',
-      'Los drukwerk vanaf €450',
+      'Drukklare bestanden voor je drukker',
     ],
     examples: ['EGY Cleaning', 'Shanti Beans'],
   },
@@ -68,7 +65,6 @@ export const services: Service[] = [
     title: 'Motion & video',
     pitch:
       'Beweging die uitlegt en opvalt: animaties en korte video’s voor je website, je socials of een scherm in je zaak.',
-    from: 850,
     includes: [
       'Explainer- en promovideo’s',
       'Reels en motion voor social',
@@ -82,7 +78,6 @@ export const services: Service[] = [
     title: 'AI & automatisatie',
     pitch:
       'Minder tijd kwijt aan herhaalwerk. Een slimme chatbot, automatische offertes of AI-beelden die passen bij je merk.',
-    from: 750,
     includes: [
       'Chatbot op je website',
       'Automatische opvolging van leads',
@@ -96,7 +91,6 @@ export const services: Service[] = [
     title: 'Apps & UX/UI',
     pitch:
       'Apps en digitale producten die helder werken, met dezelfde aanpak als bij KBC Mobile: van flow tot klikbaar prototype.',
-    from: 2500,
     includes: [
       'User flows en wireframes',
       'UI in light en dark mode',
@@ -309,7 +303,7 @@ export const testimonials: { quote: string; name: string; role: string; avatar?:
 export const faq = [
   {
     q: 'Wat kost een website?',
-    a: 'Een website op maat start vanaf €1.950 excl. btw. Een eenvoudige one-pager kan goedkoper, een site met webshop of koppelingen duurder. Na een kort gesprek krijg je een vaste prijs, zodat je vooraf weet waar je aan toe bent.',
+    a: 'Dat hangt af van wat je nodig hebt: een eenvoudige one-pager kost minder dan een site met meerdere talen, een webshop of koppelingen. Na een kort, vrijblijvend gesprek krijg je een vaste prijs, zodat je vooraf weet waar je aan toe bent.',
   },
   {
     q: 'Hoe lang duurt het?',
@@ -350,6 +344,3 @@ export const quote = {
   budgets: ['Minder dan €1.500', '€1.500 – €3.000', '€3.000 – €6.000', 'Meer dan €6.000', 'Weet ik nog niet'],
   timings: ['Zo snel mogelijk', 'Binnen 1 à 3 maanden', 'Later dit jaar', 'Ik verken nog'],
 };
-
-export const euro = (n: number) =>
-  new Intl.NumberFormat('nl-BE', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }).format(n);

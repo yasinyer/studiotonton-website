@@ -56,7 +56,6 @@ export type SvcItem = {
   title: string;
   pitch: string;
   includes: string[];
-  from: string;
   image: string;
   pageHref?: string;
   examples: { title: string; href?: string; logo?: string }[];
@@ -117,11 +116,6 @@ export function ServiceList({ items }: { items: SvcItem[] }) {
                   </div>
                 )}
                 <div className="svl__foot">
-                  <div className="price">
-                    <span className="price__from">Vanaf</span>
-                    <span className="price__n">{s.from}</span>
-                    <span className="price__vat">excl. btw</span>
-                  </div>
                   <div className="svl__actions">
                     <Link href={`/offerte?dienst=${s.key}`} className="btn" data-cta={`service-${s.key}`}>
                       Offerte aanvragen

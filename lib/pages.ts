@@ -24,7 +24,7 @@ export const servicePages: ServicePage[] = [
     slug: 'webdesign-hasselt',
     metaTitle: 'Webdesign in Hasselt en Limburg',
     metaDescription:
-      'Een website op maat voor je zaak in Hasselt of Limburg: ontworpen en gebouwd onder één dak, snel, vindbaar en gericht op meer aanvragen. Vanaf €1.950, vaste prijs vooraf.',
+      'Een website op maat voor je zaak in Hasselt of Limburg: ontworpen en gebouwd onder één dak, snel, vindbaar en gericht op meer aanvragen. Met een vaste prijs vooraf.',
     h1: 'Webdesign in Hasselt dat klanten oplevert.',
     lead:
       'Een website is pas goed als hij iets oplevert: telefoontjes, reservaties of offerte-aanvragen. studio tonton ontwerpt en bouwt websites voor ondernemers in Hasselt en de rest van Limburg, met dat doel voor ogen.',
@@ -43,7 +43,7 @@ export const servicePages: ServicePage[] = [
     faq: [
       {
         q: 'Wat kost een website in Hasselt?',
-        a: 'Een website op maat start bij studio tonton vanaf €1.950 excl. btw. Een eenvoudige one-pager kan goedkoper, een site met meerdere talen, een webshop of koppelingen duurder. Na een kort gesprek krijg je een vaste prijs.',
+        a: 'Dat hangt af van wat je nodig hebt: een eenvoudige one-pager kost minder dan een site met meerdere talen, een webshop of koppelingen. Na een kort, vrijblijvend gesprek krijg je een vaste prijs.',
       },
       {
         q: 'Hoe lang duurt het om een website te maken?',
@@ -64,7 +64,7 @@ export const servicePages: ServicePage[] = [
     slug: 'logo-en-huisstijl-limburg',
     metaTitle: 'Logo, huisstijl en drukwerk laten maken in Limburg',
     metaDescription:
-      'Logo, huisstijl en drukwerk voor ondernemers in Hasselt en Limburg: brochures, affiches, werfborden, beachflags, autobestickering en illustraties. Huisstijl vanaf €1.250, drukwerk vanaf €450.',
+      'Logo, huisstijl en drukwerk voor ondernemers in Hasselt en Limburg: brochures, affiches, werfborden, beachflags, autobestickering en illustraties. Met een vaste prijs vooraf.',
     h1: 'Een logo, huisstijl en drukwerk die bij je zaak passen.',
     lead:
       'Mensen beslissen in een paar seconden of ze je vertrouwen. Een sterke huisstijl zorgt dat je er professioneel uitziet, overal: op je gevel, je website, je bestelwagen, je werfbord en je Instagram.',
@@ -85,11 +85,11 @@ export const servicePages: ServicePage[] = [
     faq: [
       {
         q: 'Wat kost een logo en huisstijl?',
-        a: 'Een volledige huisstijl start vanaf €1.250 excl. btw. Daarin zitten het logo, kleuren, typografie en een merkgids. Extra’s zoals drukwerk of een uitgebreide set social-templates bespreken we vooraf.',
+        a: 'Dat hangt af van wat je nodig hebt. Een volledige huisstijl bevat het logo, kleuren, typografie en een merkgids; extra’s zoals drukwerk of social-templates bespreken we vooraf. Na een kort gesprek krijg je een vaste prijs.',
       },
       {
         q: 'Kan ik ook enkel drukwerk laten ontwerpen?',
-        a: 'Ja. Een brochure, affiche, flyer, werfbord, beachflag of autobestickering kan ook los, vanaf €450 excl. btw. Heb je al een huisstijl, dan werken we daarmee verder. Je krijgt drukklare bestanden voor je drukker.',
+        a: 'Ja. Een brochure, affiche, flyer, werfbord, beachflag of autobestickering kan ook los. Heb je al een huisstijl, dan werken we daarmee verder. Je krijgt drukklare bestanden voor je drukker.',
       },
       {
         q: 'Hoeveel voorstellen krijg ik?',
@@ -106,7 +106,7 @@ export const servicePages: ServicePage[] = [
     slug: 'video-en-animatie',
     metaTitle: 'Video en animatie voor je bedrijf',
     metaDescription:
-      'Explainers, reels, logo-animaties en infographics die uitleggen en opvallen. studio tonton maakt motion design voor bedrijven in Limburg en Vlaanderen. Vanaf €850.',
+      'Explainers, reels, logo-animaties en infographics die uitleggen en opvallen. studio tonton maakt motion design voor bedrijven in Limburg en Vlaanderen.',
     h1: 'Video en animatie die uitleggen en opvallen.',
     lead:
       'Beweging trekt de aandacht, in een feed vol stilstaande beelden en op een website waar bezoekers snel scrollen. We maken animaties en korte video’s die je verhaal in een paar seconden duidelijk maken.',
@@ -125,7 +125,7 @@ export const servicePages: ServicePage[] = [
     faq: [
       {
         q: 'Wat kost een animatievideo?',
-        a: 'Animatie en video starten vanaf €850 excl. btw, bijvoorbeeld voor een korte logo-animatie of een reeks reels. Een explainer van een minuut met eigen illustraties kost meer. Je krijgt vooraf een vaste prijs.',
+        a: 'Dat hangt af van de lengte en de stijl: een korte logo-animatie of een reeks reels kost minder dan een explainer van een minuut met eigen illustraties. Je krijgt vooraf een vaste prijs.',
       },
       {
         q: 'Moet ik zelf beeldmateriaal aanleveren?',
@@ -142,7 +142,7 @@ export const servicePages: ServicePage[] = [
     slug: 'ai-automatisatie-kmo',
     metaTitle: 'AI en automatisatie voor kmo’s',
     metaDescription:
-      'Minder tijd kwijt aan herhaalwerk: een chatbot op je website, automatische opvolging van aanvragen of AI-beelden in je eigen stijl. Praktische AI voor kmo’s, vanaf €750.',
+      'Minder tijd kwijt aan herhaalwerk: een chatbot op je website, automatische opvolging van aanvragen of AI-beelden in je eigen stijl. Praktische AI voor kmo’s.',
     h1: 'AI en automatisatie die je tijd besparen.',
     lead:
       'Als ondernemer heb je weinig tijd voor herhaalwerk. Met slimme automatisatie en AI neem je taken uit handen die nu elke week uren kosten, zonder dat je er zelf iets technisch voor moet kunnen.',
@@ -161,7 +161,7 @@ export const servicePages: ServicePage[] = [
     faq: [
       {
         q: 'Wat kost een AI-oplossing?',
-        a: 'Een eerste automatisatie start vanaf €750 excl. btw. Sommige tools hebben ook een klein maandelijks abonnement; dat bespreken we vooraf, zodat je weet wat het in totaal kost.',
+        a: 'Dat hangt af van wat je wilt automatiseren. Sommige tools hebben ook een klein maandelijks abonnement; dat bespreken we vooraf, zodat je weet wat het in totaal kost. Je krijgt een vaste prijs voor het werk.',
       },
       {
         q: 'Is dat veilig voor de gegevens van mijn klanten?',
@@ -178,7 +178,7 @@ export const servicePages: ServicePage[] = [
     slug: 'app-design',
     metaTitle: 'App design en UX/UI',
     metaDescription:
-      'App- en productdesign met dezelfde aanpak als bij KBC Mobile, drie keer verkozen tot beste bankapp ter wereld: van user flow tot klikbaar prototype. Vanaf €2.500.',
+      'App- en productdesign met dezelfde aanpak als bij KBC Mobile, drie keer verkozen tot beste bankapp ter wereld: van user flow tot klikbaar prototype.',
     h1: 'App design met de aanpak van de beste bankapp ter wereld.',
     lead:
       'We werkten mee aan KBC Mobile, drie keer verkozen tot beste bankapp ter wereld. Die ervaring zetten we in voor startups en bedrijven die een app of digitaal product willen bouwen dat mensen graag gebruiken.',
@@ -196,7 +196,7 @@ export const servicePages: ServicePage[] = [
     faq: [
       {
         q: 'Wat kost app design?',
-        a: 'App- en productdesign start vanaf €2.500 excl. btw voor een afgebakend traject, zoals een klikbaar prototype van de belangrijkste schermen. Grotere projecten of een vaste samenwerking bespreken we op maat.',
+        a: 'Dat hangt af van de omvang. Een afgebakend traject, zoals een klikbaar prototype van de belangrijkste schermen, krijgt een vaste prijs; grotere projecten of een vaste samenwerking bespreken we op maat.',
       },
       {
         q: 'Bouwen jullie de app ook?',

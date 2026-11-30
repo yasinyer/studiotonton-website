@@ -8,7 +8,7 @@ import { Arrow, Check } from '@/components/Icons';
 import { Reveal } from '@/components/Reveal';
 import { WhatsAppButton } from '@/components/WhatsApp';
 import { servicePages } from '@/lib/pages';
-import { euro, services, site, steps } from '@/lib/site';
+import { services, site, steps } from '@/lib/site';
 
 export function generateStaticParams() {
   return servicePages.map((p) => ({ slug: p.slug }));
@@ -43,13 +43,6 @@ export default async function DienstPage({ params }: { params: Promise<{ slug: s
       url: `${site.url}/diensten/${page.slug}`,
       provider: { '@type': 'ProfessionalService', name: 'studio tonton', url: site.url },
       areaServed: ['Hasselt', 'Limburg', 'Vlaanderen'],
-      ...(service.from && {
-        offers: {
-          '@type': 'Offer',
-          priceCurrency: 'EUR',
-          priceSpecification: { '@type': 'PriceSpecification', minPrice: service.from, priceCurrency: 'EUR', valueAddedTaxIncluded: false },
-        },
-      }),
     },
     {
       '@context': 'https://schema.org',
@@ -106,9 +99,9 @@ export default async function DienstPage({ params }: { params: Promise<{ slug: s
                 </ul>
               </div>
               <div className="price price--big">
-                <span className="price__from">Vanaf</span>
-                <span className="price__n">{service.from ? euro(service.from) : 'Op maat'}</span>
-                <span className="price__vat">excl. btw · vaste prijs na een kort gesprek</span>
+                <span className="price__from">Prijs</span>
+                <span className="price__n">Op maat</span>
+                <span className="price__vat">Je krijgt een vaste prijs na een kort, vrijblijvend gesprek.</span>
               </div>
             </div>
           </div>
@@ -202,7 +195,7 @@ export default async function DienstPage({ params }: { params: Promise<{ slug: s
                   <li key={o.slug}>
                     <Link href={`/diensten/${o.slug}`}>
                       <span>{s.title}</span>
-                      <span className="muted">vanaf {s.from ? euro(s.from) : 'op maat'}</span>
+                      <span className="muted">Meer info</span>
                       <Arrow className="" />
                     </Link>
                   </li>

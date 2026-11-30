@@ -9,7 +9,7 @@ import { WhatsAppButton } from '@/components/WhatsApp';
 import { Reveal } from '@/components/Reveal';
 import { CountUp } from '@/components/CountUp';
 import { caseStudyFor, servicePageFor } from '@/lib/pages';
-import { cases, clients, euro, faq, modes, owner, services, site, stats, steps, testimonials } from '@/lib/site';
+import { cases, clients, faq, modes, owner, services, site, stats, steps, testimonials } from '@/lib/site';
 
 /** Afbeelding die meewisselt in de dienstenlijst. */
 const serviceImage: Record<string, string> = {
@@ -31,7 +31,6 @@ export default function Home() {
     title: s.title,
     pitch: s.pitch,
     includes: s.includes,
-    from: s.from ? euro(s.from) : 'Op maat',
     image: serviceImage[s.key] ?? cases[0].image,
     pageHref: servicePageFor(s.key) ? `/diensten/${servicePageFor(s.key)!.slug}` : undefined,
     examples: s.examples.map((title) => {
@@ -119,7 +118,7 @@ export default function Home() {
               Wat studio tonton maakt
             </h2>
             <p className="t-body" style={{ maxWidth: '40ch' }}>
-              Vanaf-prijzen excl. btw. Na een kort gesprek krijg je een vaste prijs op maat.
+              Na een kort, vrijblijvend gesprek krijg je een vaste prijs op maat.
             </p>
           </div>
           <ServiceList items={svcItems} />
